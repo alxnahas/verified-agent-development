@@ -1,0 +1,14 @@
+# Credentials and machine-local state
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+secrets.json
+credentials.json
+*.token
+.DS_Store
+node_modules/
+.venv/
